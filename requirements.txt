@@ -1,0 +1,9 @@
+# This project has ZERO third-party dependencies.
+# It runs on the Python standard library only (Python >= 3.9).
+#
+# Nothing to install:
+#   python -m unittest discover -s tests -v
+#   python examples/run_backtest.py --scenario crisis
+#
+# (Optional, only if you want to plot equity curves yourself, not required:)
+# matplotlib
